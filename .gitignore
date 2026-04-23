@@ -1,0 +1,11 @@
+Dockerfile
+.env
+.git/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+*.h5
+churn_prediction_model.h5
+preprocessing_objects.pkl
